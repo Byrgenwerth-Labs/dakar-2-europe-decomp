@@ -1,0 +1,6 @@
+{
+  "name": "Dakar 2 (Europe)",
+  "exe": "SLES_508.79",
+  "sha1": "13642616fa4aa5dee34c2451174e491f7b71ccd3",
+  "relatives": ["XGRA_SLUS_206.32.elf", "XGRA_SLES_000.00"]
+}

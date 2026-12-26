@@ -1,0 +1,2 @@
+header,line,name,prototype,copies,size,address
+Libraries/MATHS/inc/vecmat.h,1444,Mat33_Det,f32 Mat33_Det(sMat33 *pMat),2,96,0x001262E8
