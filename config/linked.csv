@@ -1,0 +1,112 @@
+file,bytes,linked,why
+Libraries/ANIM/src/Anim_obj.c,824,yes,
+Libraries/ANIM/src/anim.c,33300,yes,
+Libraries/ANIM/src/anim_render_ps2.c,1252,yes,
+Libraries/ANIM/src/anim_scene.c,4356,no,.sdata: 2 of 4 words differ; .text: 17 of 1096 words differ
+Libraries/CardSlot/Src/cardslot.c,2876,yes,
+Libraries/Collision/Src/Collision.c,27868,yes,
+Libraries/DEBUG/src/debug.c,396,yes,
+Libraries/FM/Src/fm.c,828,yes,
+Libraries/FMV/PS2/src/Fmv_ps2.c,5484,yes,
+Libraries/FMV/PS2/src/audiodec.c,2304,yes,
+Libraries/FMV/PS2/src/ldimage.c,1112,yes,
+Libraries/FMV/PS2/src/strfile.c,340,yes,
+Libraries/FMV/src/Fmv.c,1332,yes,
+Libraries/FeckLib/src/FeckEd.c,6004,yes,
+Libraries/FeckLib/src/FeckLib.c,8420,no,.sdata: 2 of 8 words differ; .text: 22 of 2138 words differ
+Libraries/FeckLib/src/FeckLibInput.c,2116,yes,
+Libraries/FeckLib/src/FeckLibRender.c,14924,yes,
+Libraries/FeckLib/src/FeckLibRes.c,804,yes,
+Libraries/FeckLib/src/FeckLibScriptFn.c,3624,no,.text: 39 of 928 words differ
+Libraries/Font/src/Font.c,6260,no,.sdata: 3 of 4 words differ; .text: 8 of 1592 words differ
+Libraries/Font/src/FontScriptFn.c,1460,no,.text: 17 of 384 words differ
+Libraries/INPUT/src/PadEffects.c,536,yes,
+Libraries/INPUT/src/inputpad.c,1556,yes,
+Libraries/INPUT/src/inputpad_ps2.c,3088,no,.text: 3 of 776 words differ
+Libraries/INPUT/src/logitech_ps2.c,4416,no,.sdata: 4 of 4 words differ; .text: 15 of 1120 words differ
+Libraries/MATHS/src/plane.c,408,yes,
+Libraries/MEM/src/mem.c,4800,yes,
+Libraries/MEM/src/memfrag.c,960,yes,
+Libraries/MEMCARD/Src/jis.c,616,yes,
+Libraries/MEMCARD/Src/memcard_ps2.c,7724,yes,
+Libraries/MpegStr/audiodec.c,2392,yes,
+Libraries/MpegStr/disp.c,2112,yes,
+Libraries/MpegStr/main.c,2164,no,.text: 8 of 550 words differ
+Libraries/MpegStr/read.c,808,yes,
+Libraries/MpegStr/readbuf.c,256,yes,
+Libraries/MpegStr/strfile.c,832,yes,
+Libraries/MpegStr/vibuf.c,4100,yes,
+Libraries/MpegStr/videodec.c,2012,yes,
+Libraries/MpegStr/vobuf.c,448,yes,
+Libraries/PCfile/src/pcfile.c,180,yes,
+Libraries/PCfile/src/pcfile_ps2.c,708,yes,
+Libraries/RES/Src/Res.c,6388,yes,
+Libraries/SCRIPT/Src/InputPadScriptFn.c,1352,no,.text: 9 of 346 words differ
+Libraries/SCRIPT/Src/Script.c,6752,no,.text: 416 of 1716 words differ
+Libraries/STREAM/src/stream_ps2.c,3012,yes,
+Libraries/Scf/src/scf.c,2264,yes,
+Libraries/StringTable/src/StringGroup.c,92,yes,
+Libraries/StringTable/src/StringTable.c,776,yes,
+Libraries/StringTable/src/mbcs.c,884,yes,
+Libraries/Task/Src/Task.c,648,yes,
+Libraries/UTILITY/src/Random.c,280,yes,
+Libraries/UTILITY/src/gettime_ps2.c,424,no,.sdata: 1 of 1 words differ; .text: 3 of 108 words differ
+Libraries/UTILITY/src/storage.c,360,yes,
+Libraries/X/src/XATXManager.c,536,yes,
+Libraries/X/src/xarrays_ps2.c,3820,yes,
+Libraries/X/src/xcamera_ps2.c,1720,yes,
+Libraries/X/src/xdma_ps2.c,1176,yes,
+Libraries/X/src/xeffects.c,1184,yes,
+Libraries/X/src/xgrab_ps2.c,44,yes,
+Libraries/X/src/xmain.c,1644,yes,
+Libraries/X/src/xmath_ps2.c,3256,yes,
+Libraries/X/src/xmem_ps2.c,284,yes,
+Libraries/X/src/xrender_ps2.c,26776,no,1 functions are not in its object
+Libraries/X/src/xrenderstate_ps2.c,4308,yes,
+Libraries/X/src/xsimple_ps2.c,536,yes,
+Libraries/X/src/xsprite_ps2.c,1800,yes,
+Libraries/X/src/xtex_ps2.c,3388,yes,
+Libraries/X/src/xvideo_ps2.c,3852,yes,
+Libraries/alphasort/src/alphasort.c,1328,yes,
+ParisDakar2/CODE/MAIN/src/Camera.c,41352,no,1 functions are not in its object
+ParisDakar2/CODE/MAIN/src/CarCollision.c,2708,yes,
+ParisDakar2/CODE/MAIN/src/CarPhysics.c,52608,yes,
+ParisDakar2/CODE/MAIN/src/DakCol.c,31664,yes,
+ParisDakar2/CODE/MAIN/src/Damage.c,3716,yes,
+ParisDakar2/CODE/MAIN/src/DbgRender.c,5424,no,.sdata: 1 of 1 words differ; .text: 3 of 1364 words differ
+ParisDakar2/CODE/MAIN/src/Detail.c,644,yes,
+ParisDakar2/CODE/MAIN/src/Game.c,16856,no,.text: 32 of 4232 words differ
+ParisDakar2/CODE/MAIN/src/GamePad.c,3464,yes,
+ParisDakar2/CODE/MAIN/src/Hud.c,18972,no,.text: 21 of 4766 words differ
+ParisDakar2/CODE/MAIN/src/Level.c,804,yes,
+ParisDakar2/CODE/MAIN/src/Menu.c,32820,no,.rodata: 3 of 2002 words differ; .text: 7 of 8238 words differ
+ParisDakar2/CODE/MAIN/src/PhysObj.c,10100,yes,
+ParisDakar2/CODE/MAIN/src/PhysicsBody.c,6788,yes,
+ParisDakar2/CODE/MAIN/src/ScriptExec.c,512,no,.text: 25 of 130 words differ
+ParisDakar2/CODE/MAIN/src/Shadow.c,8116,no,.text: 4 of 2032 words differ
+ParisDakar2/CODE/MAIN/src/Skeleton.c,7960,no,.text: 2 of 1992 words differ
+ParisDakar2/CODE/MAIN/src/Sound.c,20208,no,.text: 23 of 5088 words differ
+ParisDakar2/CODE/MAIN/src/StateReplay.c,1816,yes,
+ParisDakar2/CODE/MAIN/src/TerraGen.c,33928,yes,
+ParisDakar2/CODE/MAIN/src/Triggers.c,3024,yes,
+ParisDakar2/CODE/MAIN/src/Vehicle.c,64108,no,2 functions are not in its object
+ParisDakar2/CODE/MAIN/src/VehicleAI.c,23888,no,2 functions are not in its object
+ParisDakar2/CODE/MAIN/src/Weather.c,8716,no,.text: 2 of 2188 words differ
+ParisDakar2/CODE/MAIN/src/World.c,31476,no,2 functions are not in its object
+ParisDakar2/CODE/MAIN/src/XMDLerp_ps2.c,1452,yes,
+ParisDakar2/CODE/MAIN/src/XMDdust_ps2.c,4912,no,.text: 1 of 1232 words differ
+ParisDakar2/CODE/MAIN/src/careffect.c,18340,no,.text: 3 of 4604 words differ
+ParisDakar2/CODE/MAIN/src/dakpart.c,5368,no,1 functions are not in its object
+ParisDakar2/CODE/MAIN/src/enveffect.c,3508,no,.text: 2 of 888 words differ
+ParisDakar2/CODE/MAIN/src/frontend.c,22540,no,.sdata: 15 of 168 words differ; .text: 95 of 5652 words differ
+ParisDakar2/CODE/MAIN/src/libscedemo.c,384,yes,
+ParisDakar2/CODE/MAIN/src/main.c,3780,no,.data: 2 of 10 words differ; .sdata: 13 of 20 words differ; .text: 40 of 954 words differ
+ParisDakar2/CODE/MAIN/src/movies.c,60,yes,
+ParisDakar2/CODE/MAIN/src/ocean.c,2336,yes,
+ParisDakar2/CODE/MAIN/src/pdvfx.c,1776,no,.sdata: 3 of 10 words differ; .text: 5 of 448 words differ
+ParisDakar2/CODE/MAIN/src/platform_ps2.c,1436,no,.text: 24 of 360 words differ
+ParisDakar2/CODE/MAIN/src/replay.c,2168,no,.rodata: 4 of 4 words differ; .text: 3 of 548 words differ
+ParisDakar2/CODE/MAIN/src/replaysave_ps2.c,4136,yes,
+ParisDakar2/CODE/MAIN/src/splash.c,1652,yes,
+ParisDakar2/CODE/MAIN/src/uassert_ps2.c,164,yes,
+ParisDakar2/CODE/MAIN/src/vfxflare.c,8476,yes,
