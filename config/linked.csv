@@ -2,7 +2,7 @@ file,bytes,linked,why
 Libraries/ANIM/src/Anim_obj.c,824,yes,
 Libraries/ANIM/src/anim.c,33300,yes,
 Libraries/ANIM/src/anim_render_ps2.c,1252,yes,
-Libraries/ANIM/src/anim_scene.c,4356,no,.sdata: 2 of 4 words differ; .text: 17 of 1096 words differ
+Libraries/ANIM/src/anim_scene.c,4356,yes,
 Libraries/CardSlot/Src/cardslot.c,2876,yes,
 Libraries/Collision/Src/Collision.c,27868,yes,
 Libraries/DEBUG/src/debug.c,396,yes,
@@ -13,17 +13,17 @@ Libraries/FMV/PS2/src/ldimage.c,1112,yes,
 Libraries/FMV/PS2/src/strfile.c,340,yes,
 Libraries/FMV/src/Fmv.c,1332,yes,
 Libraries/FeckLib/src/FeckEd.c,6004,yes,
-Libraries/FeckLib/src/FeckLib.c,8420,no,.sdata: 2 of 8 words differ; .text: 22 of 2138 words differ
+Libraries/FeckLib/src/FeckLib.c,8420,yes,
 Libraries/FeckLib/src/FeckLibInput.c,2116,yes,
 Libraries/FeckLib/src/FeckLibRender.c,14924,yes,
 Libraries/FeckLib/src/FeckLibRes.c,804,yes,
 Libraries/FeckLib/src/FeckLibScriptFn.c,3624,no,.text: 39 of 928 words differ
-Libraries/Font/src/Font.c,6260,no,.sdata: 3 of 4 words differ; .text: 8 of 1592 words differ
+Libraries/Font/src/Font.c,6260,yes,
 Libraries/Font/src/FontScriptFn.c,1460,no,.text: 17 of 384 words differ
 Libraries/INPUT/src/PadEffects.c,536,yes,
 Libraries/INPUT/src/inputpad.c,1556,yes,
 Libraries/INPUT/src/inputpad_ps2.c,3088,no,.text: 3 of 776 words differ
-Libraries/INPUT/src/logitech_ps2.c,4416,no,.sdata: 4 of 4 words differ; .text: 15 of 1120 words differ
+Libraries/INPUT/src/logitech_ps2.c,4416,yes,
 Libraries/MATHS/src/plane.c,408,yes,
 Libraries/MEM/src/mem.c,4800,yes,
 Libraries/MEM/src/memfrag.c,960,yes,
@@ -50,7 +50,7 @@ Libraries/StringTable/src/StringTable.c,776,yes,
 Libraries/StringTable/src/mbcs.c,884,yes,
 Libraries/Task/Src/Task.c,648,yes,
 Libraries/UTILITY/src/Random.c,280,yes,
-Libraries/UTILITY/src/gettime_ps2.c,424,no,.sdata: 1 of 1 words differ; .text: 3 of 108 words differ
+Libraries/UTILITY/src/gettime_ps2.c,424,yes,
 Libraries/UTILITY/src/storage.c,360,yes,
 Libraries/X/src/XATXManager.c,536,yes,
 Libraries/X/src/xarrays_ps2.c,3820,yes,
@@ -73,13 +73,13 @@ ParisDakar2/CODE/MAIN/src/CarCollision.c,2708,yes,
 ParisDakar2/CODE/MAIN/src/CarPhysics.c,52608,yes,
 ParisDakar2/CODE/MAIN/src/DakCol.c,31664,yes,
 ParisDakar2/CODE/MAIN/src/Damage.c,3716,yes,
-ParisDakar2/CODE/MAIN/src/DbgRender.c,5424,no,.sdata: 1 of 1 words differ; .text: 3 of 1364 words differ
+ParisDakar2/CODE/MAIN/src/DbgRender.c,5424,yes,
 ParisDakar2/CODE/MAIN/src/Detail.c,644,yes,
 ParisDakar2/CODE/MAIN/src/Game.c,16856,no,.text: 32 of 4232 words differ
 ParisDakar2/CODE/MAIN/src/GamePad.c,3464,yes,
 ParisDakar2/CODE/MAIN/src/Hud.c,18972,no,.text: 21 of 4766 words differ
 ParisDakar2/CODE/MAIN/src/Level.c,804,yes,
-ParisDakar2/CODE/MAIN/src/Menu.c,32820,no,.rodata: 3 of 2002 words differ; .text: 7 of 8238 words differ
+ParisDakar2/CODE/MAIN/src/Menu.c,32820,no,.rodata: 3 of 2002 words differ; .text: 5 of 8238 words differ
 ParisDakar2/CODE/MAIN/src/PhysObj.c,10100,yes,
 ParisDakar2/CODE/MAIN/src/PhysicsBody.c,6788,yes,
 ParisDakar2/CODE/MAIN/src/ScriptExec.c,512,no,.text: 25 of 130 words differ
@@ -98,14 +98,14 @@ ParisDakar2/CODE/MAIN/src/XMDdust_ps2.c,4912,no,.text: 1 of 1232 words differ
 ParisDakar2/CODE/MAIN/src/careffect.c,18340,no,.text: 3 of 4604 words differ
 ParisDakar2/CODE/MAIN/src/dakpart.c,5368,no,1 functions are not in its object
 ParisDakar2/CODE/MAIN/src/enveffect.c,3508,no,.text: 2 of 888 words differ
-ParisDakar2/CODE/MAIN/src/frontend.c,22540,no,.sdata: 15 of 168 words differ; .text: 95 of 5652 words differ
+ParisDakar2/CODE/MAIN/src/frontend.c,22540,no,.sdata: 15 of 168 words differ; .text: 94 of 5652 words differ
 ParisDakar2/CODE/MAIN/src/libscedemo.c,384,yes,
-ParisDakar2/CODE/MAIN/src/main.c,3780,no,.data: 2 of 10 words differ; .sdata: 13 of 20 words differ; .text: 40 of 954 words differ
+ParisDakar2/CODE/MAIN/src/main.c,3780,no,.text: 1 of 954 words differ
 ParisDakar2/CODE/MAIN/src/movies.c,60,yes,
 ParisDakar2/CODE/MAIN/src/ocean.c,2336,yes,
 ParisDakar2/CODE/MAIN/src/pdvfx.c,1776,no,.sdata: 3 of 10 words differ; .text: 5 of 448 words differ
-ParisDakar2/CODE/MAIN/src/platform_ps2.c,1436,no,.text: 24 of 360 words differ
-ParisDakar2/CODE/MAIN/src/replay.c,2168,no,.rodata: 4 of 4 words differ; .text: 3 of 548 words differ
+ParisDakar2/CODE/MAIN/src/platform_ps2.c,1436,yes,
+ParisDakar2/CODE/MAIN/src/replay.c,2168,yes,
 ParisDakar2/CODE/MAIN/src/replaysave_ps2.c,4136,yes,
 ParisDakar2/CODE/MAIN/src/splash.c,1652,yes,
 ParisDakar2/CODE/MAIN/src/uassert_ps2.c,164,yes,
