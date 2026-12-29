@@ -105,9 +105,11 @@ the same static variables. It must also pass the [match] rules (`rules`); until 
 
 <img src="docs/status.svg" alt="Progress map" width="780">
 
-<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`. `python tools/progress_report.py FILE` writes the same figures as an objdiff report, which [ByteMatch](https://bytematch.dev) reads.</sub>
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`. `python tools/progress_report.py FILE` writes an objdiff report for [ByteMatch](https://bytematch.dev); it counts every function, the libraries included.</sub>
 
 <!-- status:figures -->1,855 of 1,864 functions matched (99.52%), 735,780 of 759,044 bytes (96.94%).
+
+<!-- whole:figures -->With the libraries that the program contains: 1,954 of 2,877 functions (67.92%), 760,588 of 955,384 bytes (79.61%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/dakar-2-europe-decomp) shows these.
 
 <!-- linked:figures -->Linked: 85 of 111 files, 378,620 of 759,044 bytes (49.88%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
 
@@ -115,7 +117,7 @@ the same static variables. It must also pass the [match] rules (`rules`); until 
 <details>
 <summary><b>What is missing</b></summary>
 
-The map and the figures count the code that this project decompiles: 759,044 of the 1,012,412 bytes of code in the executable (75%). The rest isn't here:
+The map and the first line of figures count the code of `src/`: 759,044 of the 1,012,412 bytes of code in the executable (75%). The rest isn't here:
 
 | What | Functions | Bytes | |
 |---|---|---|---|
@@ -125,7 +127,7 @@ The map and the figures count the code that this project decompiles: 759,044 of 
 
 The programs for the vector units, 51,328 bytes, are here: 1 file in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLES_508.79 vu` compares them with the original, and all are identical. The figures don't count them.
 
-More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: zlib 1.1.3, the sound library `Libraries/SND`, and `Spline.cpp` and `Bezier.cpp` of `Libraries/MATHS`. All 99 functions, 24,808 bytes, match, with everything they refer to: `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists them. The figures don't count them. zlib is other people's work under its own licence, which stands in its files.
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: zlib 1.1.3, the sound library `Libraries/SND`, and `Spline.cpp` and `Bezier.cpp` of `Libraries/MATHS`. All 99 functions, 24,808 bytes, match, with everything they refer to: `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists them. The map doesn't count them; the figures with the libraries do. zlib is other people's work under its own licence, which stands in its files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
