@@ -111,6 +111,24 @@ the same static variables. It must also pass the [match] rules (`rules`); until 
 
 </details>
 <details>
+<summary><b>What is missing</b></summary>
+
+The map and the figures count the code that this project decompiles: 759,044 of the 1,012,412 bytes of code in the executable (75%). The rest isn't here:
+
+| What | Functions | Bytes | |
+|---|---|---|---|
+| **The studio's own:** `Spline.cpp` and `Bezier.cpp` of `Libraries/MATHS` | 19 | 6,680 | **not decompiled**; the only C++ files |
+| **The studio's own:** the sound library, `Libraries/SND` in [XGRA](https://github.com/Byrgenwerth-Labs/xgra-usa-decomp) | 51 | 5,712 | **not decompiled**; only its names are known here |
+| Libraries that come with the tools: Sony's, the C library, GCC's | 884 | 164,032 | part of every PS2 game |
+| zlib | 29 | 12,416 | public source |
+| Logitech's library for steering wheels | 30 | 7,500 | Logitech's |
+| Programs for the vector units |  | 51,328 | **not decompiled**; not C |
+| Without a name: the space between functions, and small pieces of the libraries |  | 5,700 |  |
+
+[`config/left_out.csv`](config/left_out.csv) names every function of it.
+
+</details>
+<details>
 <summary><b>Which files</b></summary>
 
 `src/` is the original's `X:/Dev/`: `ParisDakar2/CODE/MAIN/src/Vehicle.c`, `Libraries/MATHS/inc/vecmat.h`. `ParisDakar2` is the game's name in its own paths. The files keep the spelling of the debug info. An inline function of a header
