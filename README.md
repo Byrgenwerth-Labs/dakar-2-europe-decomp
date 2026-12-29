@@ -1,7 +1,36 @@
-# Dakar 2 decompilation (Europe)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+  <img src="docs/readme/banner-light.svg" alt="Dakar 2. Europe, 2002. A road between two races. With the share of its functions and code matched so far." width="100%">
+</picture>
+
+<div align="center">
+
+*A byte-matching decompilation of Dakar 2 (Europe)*<br>
+*(PlayStation 2): C that the original compiler turns back*<br>
+*into the game's own instructions, function by function.*
+
+</div>
+
+<div align="center">
+
+<sub>[status](docs/status.svg) &nbsp;·&nbsp; [what the code revealed](NOTES.md) &nbsp;·&nbsp; [which C gives which code](docs/idioms.md) &nbsp;·&nbsp; [the source rules](AGENTS.md)</sub>
+
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-how-it-works-dark.svg">
+  <img src="docs/readme/heading-how-it-works-light.svg" alt="How it works" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/how-it-works-dark.svg">
+  <img src="docs/readme/how-it-works-light.svg" alt="The source in src/ is compiled again with the original compiler and options, and compared with the original, function by function." width="100%">
+</picture>
 
 A byte-matching decompilation of **Dakar 2 (Europe)**, PlayStation 2, SLES-50879, of 2002-11-28. Its executable has the debug info, so types, names, source files and lines are the originals. It is optimised.
-The studio's next game, XGRA, shares its libraries and has two decompilations of its own, [the American release](https://github.com/lemiur/xgra-usa-decomp) and [a prototype](https://github.com/lemiur/xgra-prototype-decomp).
+The studio's next game, XGRA, shares its libraries and has two decompilations of its own, [the American release](https://github.com/Byrgenwerth-Labs/xgra-usa-decomp) and [a prototype](https://github.com/Byrgenwerth-Labs/xgra-prototype-decomp).
 Where this game has the same functions, their source was the start.
 
 **Progress: 1,855 of 1,864 functions** of the game's own code compile to the original's bytes, 96.94% of 759,044 bytes: 957 of the 958 functions in the studio's libraries and 898 of the game's own 906. 105 of the 111 files with functions are
@@ -9,11 +38,12 @@ complete, constants included. Nine functions are open: `notes/open/` has the bes
 
 NOTES.md says how the compiler was found, what this game has in common with XGRA, which odd forms the source has and why, which mistakes the original has, and what is still open.
 
-No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. One source file, FEFONTS.c, was nothing but the game's fonts as numbers (340,424 bytes):
-they aren't here either, and step 3 of the setup takes them from your executable. The texts that stand in the code are here, because the source doesn't match without them. They belong to their owners.
-This is an unofficial project, not connected with the game's developer or publishers.
+<a id="setup"></a>
 
-## Setup
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-setup-dark.svg">
+  <img src="docs/readme/heading-setup-light.svg" alt="Setup" width="100%">
+</picture>
 
 1. Put the release's executable in `orig/` as `SLES_508.79` (9,329,596 bytes; it has this name on the disc). SHA-1: `13642616fa4aa5dee34c2451174e491f7b71ccd3`
 2. Get `ee-gcc2.95.3-114` and `ee-gcc2.9-991111` from [decompme/compilers](https://github.com/decompme/compilers), each in a folder of its name under `~/ps2-compilers`. For another place, change "compilers" in
@@ -31,7 +61,12 @@ Three tools use XGRA as well, if you have it. None of the steps above needs it:
 - `near` also looks for near-twins in the American executable, `orig/XGRA_SLUS_206.32.elf` (SHA-1 `e442b3063ad9dd5515d1071204e0ba4ff14ab7d4`).
 - With that file and the prototype's, `orig/XGRA_SLES_000.00` (SHA-1 `d3f700c5545f447dacd966306c179b3d34e660fc`), in place, `extract.py` writes `config/relatives_locals.csv` anew.
 
-## Working on a function
+<a id="working-on-a-function"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-working-dark.svg">
+  <img src="docs/readme/heading-working-light.svg" alt="Working on a function" width="100%">
+</picture>
 
 ```
 python tools/show.py VehicleRepair                      # instructions with source lines, inlined functions, variables with registers
@@ -62,14 +97,30 @@ build/bin/rules                                         # check src/ against the
 A function counts as matched when its length and every instruction are identical, every address points at the same function, variable or constant as in the original, and it declares
 the same static variables. It must also pass the [match] rules (`rules`); until then it stands in `notes/open/`, not in `src/`.
 
-## Which files
+<table>
+<tr>
+<td>
+<details>
+<summary><b>The progress map</b></summary>
+
+<img src="docs/status.svg" alt="Progress map" width="780">
+
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`.</sub>
+
+<!-- status:figures -->1,855 of 1,864 functions matched (99.52%), 735,780 of 759,044 bytes (96.94%).
+
+</details>
+<details>
+<summary><b>Which files</b></summary>
 
 `src/` is the original's `X:/Dev/`: `ParisDakar2/CODE/MAIN/src/Vehicle.c`, `Libraries/MATHS/inc/vecmat.h`. `ParisDakar2` is the game's name in its own paths. The files keep the spelling of the debug info. An inline function of a header
 stands once, in its header; the debug info tells which instructions came from which of its lines, and `config/inlines.csv` has the result.
 
 **Left out:** zlib, which is public source, and the two C++ files of MATHS (`Spline.cpp`, `Bezier.cpp`). Sony's, Logitech's and the C library have no debug info. `tools/game.h` and the top of `tools/stabs.py` decide this.
 
-## Compiler
+</details>
+<details>
+<summary><b>Compiler</b></summary>
 
 | | |
 |---|---|
@@ -80,7 +131,9 @@ stands once, in its header; the debug info tells which instructions came from wh
 
 NOTES.md has the test of the combinations. There are no workarounds in the compiler.
 
-## Layout
+</details>
+<details>
+<summary><b>Layout</b></summary>
 
 | Path | |
 |---|---|
@@ -98,15 +151,19 @@ NOTES.md has the test of the combinations. There are no workarounds in the compi
 | `NOTES.md` | what is known about the game's source and the compiler, and what is open |
 | `AGENTS.md` | the source rules |
 
-## Is the comparison to be trusted?
+</details>
+<details>
+<summary><b>Is the comparison to be trusted?</b></summary>
 
 `build/bin/mutate` plants a mistake in every matching function and compares again. A round on the finished source (`mutate -s src -n 1 -r 7`) planted 1,290 mistakes. 1,231 of them compiled, and 7 of these still matched. All were read, and none
 is a hole: they compile to the same code, or change the size of a local array within its padding. In another test each of the 16,335 addresses in the matching functions was changed in the original, one at a time. All but 14 were noticed, and in
 those the other address holds the same value. NOTES.md, "Tests of the tools", has the details.
 
-The self-tests of the tools are in [Hard Hitter Tennis](https://github.com/lemiur/hard-hitter-tennis-decomp), where the tools come from.
+The self-tests of the tools are in [Hard Hitter Tennis](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp), where the tools come from.
 
-## Not done yet
+</details>
+<details>
+<summary><b>Not done yet</b></summary>
 
 - Nine functions are open. NOTES.md, "The open functions", says what is known about each.
 
@@ -127,6 +184,24 @@ The self-tests of the tools are in [Hard Hitter Tennis](https://github.com/lemiu
 - The names of over 200 locals and inline functions and of many constants are ours, because the debug info doesn't have them. They say `// our name`, or stand in `include/names.h`. Others come from XGRA.
 - Several forms of source can give the same optimised code. Where the records suggest another form than ours, `match` says so; these notes were not settled one by one.
 
-## Credits
+</details>
+<details>
+<summary><b>Credits</b></summary>
 
-The tools come from the decompilations of [Hard Hitter Tennis](https://github.com/lemiur/hard-hitter-tennis-decomp), Go Go Golf and XGRA. The compilers are kept by [decompme](https://github.com/decompme/compilers).
+The tools come from the decompilations of [Hard Hitter Tennis](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp), Go Go Golf and XGRA. The compilers are kept by [decompme](https://github.com/decompme/compilers).
+
+</details>
+<details>
+<summary><b>Disclaimer</b></summary>
+
+No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. One source file, FEFONTS.c, was nothing but the game's fonts as numbers (340,424 bytes):
+they aren't here either, and step 3 of the setup takes them from your executable. The texts that stand in the code are here, because the source doesn't match without them. They belong to their owners.
+This is an unofficial project, not connected with the game's developer or publishers.
+
+Rights holders who have a concern about this repository can write to the e-mail address on
+[the organization's GitHub profile](https://github.com/Byrgenwerth-Labs).
+
+</details>
+</td>
+</tr>
+</table>
