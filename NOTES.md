@@ -5,7 +5,7 @@ Dakar 2 (Europe), PlayStation 2, SLES-50879, 2002-11-28. `ParisDakar2` is the ga
 ## State (2026-12-25)
 
 - 1,855 of 1,864 functions match, 735,780 of 759,044 bytes (96.94%); 105 of 111 files with functions are complete. The other nine functions stand in `notes/open/` ("The open functions").
-- What the executable has: 906 functions of the game (514,160 bytes, 42 files) and 958 of the studio's libraries (244,884 bytes). Left out are zlib, the two C++ files of MATHS, and everything without debug info: Sony's and Logitech's libraries, the C library
+- What the executable has: 906 functions of the game (514,160 bytes, 42 files) and 958 of the studio's libraries (244,884 bytes). zlib, the two C++ files of MATHS and the sound library are in `named/`. Left out is everything without debug info: Sony's and Logitech's libraries, the C library
   and the compiler's.
 - **FEFONTS.c** is a resource file as a C array, and only that. Its contents aren't source, so `tools/extract.py` writes them to `include/fefonts_data.h` from the executable (`CONTENTS`).
 - `build.py --types`: 5,360 of 5,360 size and offset checks pass. `rules`: no [match] finding.
